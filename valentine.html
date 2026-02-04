@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💘</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+margin: 0;
+height: 100vh;
+background: #ffe6f0;
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: Arial, sans-serif;
+overflow: hidden;
+}
+
+.box {
+text-align: center;
+}
+
+h1 {
+color: #ff4d6d;
+margin-bottom: 30px;
+}
+
+button {
+padding: 14px 24px;
+font-size: 18px;
+border-radius: 12px;
+border: none;
+}
+
+.yes {
+background: #ff4d6d;
+color: white;
+}
+
+.no {
+position: fixed;
+background: #ccc;
+left: 50%;
+top: 60%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="box">
+<h1>Will you be my Valentine? 💘</h1>
+<button class="yes" onclick="yesClicked()">Yes 💕</button>
+</div>
+
+<button class="no" id="noBtn">No 😒</button>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const box = document.getElementById("box");
+
+function moveNo() {
+const x = Math.random() * (window.innerWidth - 100);
+const y = Math.random() * (window.innerHeight - 60);
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+}
+
+noBtn.addEventListener("click", moveNo);
+noBtn.addEventListener("touchstart", moveNo);
+
+function yesClicked() {
+box.innerHTML = "<h1>I love you shonu, 14th month on 14th🥹💓💌💖</h1>";
+noBtn.style.display = "none";
+}
+</script>
+
+</body>
+</html>
